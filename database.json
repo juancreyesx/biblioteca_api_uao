@@ -1,0 +1,11 @@
+[
+    {
+        "id": "string",
+        "titulo": "cien anios de soledad",
+        "autor": "gabo",
+        "categoria": "string",
+        "anio_publicacion": 2026,
+        "total_ejemplares": 1,
+        "ejemplares_disponibles": 0
+    }
+]
